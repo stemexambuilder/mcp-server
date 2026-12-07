@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stemexambuilder/exam-builder",
+  "title": "STEM Exam Builder: IGCSE papers from past-paper questions",
+  "description": "Builds IGCSE papers from past-paper questions, 2010 to 2025: topic tests, full mocks and homework.",
+  "version": "1.0.2",
+  "websiteUrl": "https://stemexambuilder.com/igcse-mcp-server",
+  "repository": {
+    "url": "https://github.com/stemexambuilder/mcp-server",
+    "source": "github",
+    "id": "1486468217"
+  },
+  "icons": [
+    {
+      "src": "https://stemexambuilder.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stemexambuilder.com/mcp"
+    }
+  ]
+}
